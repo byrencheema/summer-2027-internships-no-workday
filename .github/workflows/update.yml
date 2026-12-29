@@ -19,7 +19,7 @@ jobs:
         run: |
           if [[ "$(date -u +%F)" < "$END" ]]; then
             curl -fsS --retry 3 https://itsheadcount.com/no-workday-internships.md -o new.md
-            test "$(grep -c '^| ' new.md)" -gt 2
+            grep -q '^| .*](http' new.md
             mv new.md README.md
           elif ! grep -q "no longer updated" README.md; then
             sed -i '1a\\n**This list is no longer updated.**' README.md
