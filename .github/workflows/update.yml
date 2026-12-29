@@ -1,0 +1,38 @@
+# For the public internship list repo, at .github/workflows/update.yml. Copies the list into README.md once a day until
+# END, then marks the list as finished and turns itself off.
+name: Update list
+on:
+  schedule:
+    - cron: "0 15 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+env:
+  END: "2027-06-28"
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Write the list
+        run: |
+          if [[ "$(date -u +%F)" < "$END" ]]; then
+            curl -fsS --retry 3 https://itsheadcount.com/no-workday-internships.md -o new.md
+            test "$(grep -c '^| ' new.md)" -gt 2
+            mv new.md README.md
+          elif ! grep -q "no longer updated" README.md; then
+            sed -i '1a\\n**This list is no longer updated.**' README.md
+          fi
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --cached --quiet || git commit -m "docs: update list"
+          git push
+      - name: Turn off after the end date
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [[ ! "$(date -u +%F)" < "$END" ]]; then gh workflow disable update.yml --repo "$GITHUB_REPOSITORY"; fi
