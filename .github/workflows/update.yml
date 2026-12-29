@@ -1,9 +1,9 @@
-# For the public internship list repo, at .github/workflows/update.yml. Copies the list into README.md once a day until
+# For the public internship list repo, at .github/workflows/update.yml. Copies the list into README.md after each job refresh until
 # END, then marks the list as finished and turns itself off.
 name: Update list
 on:
   schedule:
-    - cron: "0 15 * * *"
+    - cron: "30 4,16 * * *"
   workflow_dispatch:
 permissions:
   contents: write
