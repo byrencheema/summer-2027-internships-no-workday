@@ -2,14 +2,14 @@
 
 # Summer 2027 Software Engineering Internships (No Workday)
 
-**267 open Summer 2027 internships** in software engineering, AI, machine learning and data science in the US. None of them use Workday, so there is no account to make for each company.
+**265 open Summer 2027 internships** in software engineering, AI, machine learning and data science in the US. None of them use Workday, so there is no account to make for each company.
 
 **[headcount](https://itsheadcount.com/?ref=github) can fill out these applications for you.** [Create a free account](https://itsheadcount.com/signup?ref=github) and send 5 a day for free.
 
 ## Browse by role
 
-- [Software engineering internships](#software-engineering-internships) (178)
-- [AI and machine learning internships](#ai-and-machine-learning-internships) (55)
+- [Software engineering internships](#software-engineering-internships) (177)
+- [AI and machine learning internships](#ai-and-machine-learning-internships) (54)
 - [Data science internships](#data-science-internships) (34)
 
 ## Software engineering internships
@@ -34,7 +34,6 @@
 | **Cobot** | SWE Intern, Autonomy - Rising Freshmen, Sophomores & Juniors | Santa Clara, California | Dec&nbsp;16 | [Apply](https://jobs.ashbyhq.com/cobot/bd9e3402-4d7f-48ad-8ce8-febb81364b56) |
 | **Cobot** | SWE Intern, Platform | Santa Clara, California | Dec&nbsp;15 | [Apply](https://jobs.ashbyhq.com/cobot/e51cd317-2fa5-4f58-8bd7-e3cd1e6d1f8a) |
 | **ASI** | Software Engineer Intern (Summer '27) | Boston, US | Dec&nbsp;15 | [Apply](https://jobs.ashbyhq.com/airspace-intelligence.com/210a7893-d9e1-4f75-9efb-cbe7879ed018) |
-| **Shield** | June 2027 Co-Op Software Engineer - Hardware Test - 6381 | Seattle, WA, US | Dec&nbsp;15 | [Apply](https://jobs.ashbyhq.com/shield/489116f1-7611-4c12-949e-b03bfc36b333) |
 | **Skydio** | Wireless Software Engineer Intern - Summer 2027 | San Mateo, California, United States | Dec&nbsp;14 | [Apply](https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639) |
 | **Rocket Lab Corporation** | Flight Software Intern Summer 2027 | Long Beach, CA | Dec&nbsp;11 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8232634003) |
 | **Planet** | Intern, Software Engineer - Enterprise AI | San Francisco, CA | Dec&nbsp;11 | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8448489) |
@@ -251,7 +250,6 @@
 | **Bedrock Robotics Inc** | 2027 Internship Behavior Machine Learning Engineer, World Models | San Francisco, CA | Sep&nbsp;10 | [Apply](https://jobs.ashbyhq.com/bedrock-robotics/c51d682e-58ee-44de-886f-4cfacb56d2e1) |
 | **DV Trading** | AI Engineer Intern - Summer 2027 | Chicago | Sep&nbsp;9 | [Apply](https://job-boards.greenhouse.io/dvtrading/jobs/4732429005) |
 | **Coinbase** | Machine Learning Engineer Intern | Hybrid - San Francisco, CA | Sep&nbsp;8 | [Apply](https://www.coinbase.com/careers/positions/8175441?gh_jid=8175441) |
-| **Allen Control Systems** | Computer Vision/Machine Learning Intern, 2027 | Austin, TX | Sep&nbsp;8 | [Apply](https://jobs.ashbyhq.com/allen-control-systems/a7831fef-7125-4c03-b828-5f0472989037) |
 | **Skydio** | Autonomy Engineer Intern, Computer Vision / Deep Learning, 2027 | San Mateo, California, United States | Sep&nbsp;3 | [Apply](https://jobs.ashbyhq.com/skydio/ae4a6f7d-a240-4fa2-8c8e-04cc906e4ef9) |
 | **The Nuclear Company** | Summer 2027 AI/ML Engineering Intern | Washington, DC | Aug&nbsp;7 | [Apply](https://job-boards.greenhouse.io/thenuclearcompany/jobs/5383231008) |
 
