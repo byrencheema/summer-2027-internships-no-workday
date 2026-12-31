@@ -16,6 +16,7 @@
 
 | Company | Role | Location | Posted | Apply |
 | --- | --- | --- | --- | --- |
+| **Nuro** | 2027 Summer Intern, Embedded Software Engineer | Mountain View, California (HQ) | Dec&nbsp;31 | [Apply](https://nuro.ai/careersitem?gh_jid=8470421) |
 | **CYLNDR Studios** | CYLNDR Studios Internship - Jr. Developer | Durham, NC, New York, NY | Dec&nbsp;22 | [Apply](https://job-boards.greenhouse.io/cylndrstudios/jobs/8510153) |
 | **Element Biosciences** | Software Development Intern | San Diego - Headquarters | Dec&nbsp;21 | [Apply](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293648004) |
 | **Element Biosciences** | Software Automation Test Intern | San Diego - Headquarters | Dec&nbsp;18 | [Apply](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293645004) |
@@ -158,7 +159,6 @@
 | **Waymo** | 2027 Summer Intern, MS/PhD, Software Engineer | San Francisco, California | Sep&nbsp;14 | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8193731) |
 | **Cirrus Logic** | 2027 Internship - Embedded Software Test Engineer | Austin, Texas | Sep&nbsp;11 | [Apply](https://jobs.eu.lever.co/cirrus/db51b041-8f20-48e0-af08-be71201a8175) |
 | **Xcimer Energy** | Summer 2027 Internship - Computational and Software Engineering | Denver, CO | Sep&nbsp;11 | [Apply](https://jobs.lever.co/xcimer/fee9965c-8040-4614-8fd1-10bddfe3b911) |
-| **DV Trading** | Software Developer Intern - Summer 2027 (DV Equities) | New York | Sep&nbsp;11 | [Apply](https://job-boards.greenhouse.io/dvtrading/jobs/4733138005) |
 | **Tanium** | Software Engineering Intern – Summer 2027 | Durham, NC (Hybrid) +1 | Sep&nbsp;10 | [Apply](https://job-boards.greenhouse.io/tanium/jobs/8181017) |
 | **Immuta** | Platform & Site Reliability Engineering Internship - Summer 2027 | Columbus, OH | Sep&nbsp;9 | [Apply](https://jobs.lever.co/immuta/3c4cb235-6138-4a50-add2-666a5216427e) |
 | **Saronic Technologies** | Software Engineer Intern (Summer 2027) | Austin, TX | Sep&nbsp;9 | [Apply](https://jobs.ashbyhq.com/saronic/60afb634-5515-4347-824a-3816735541c2) |
