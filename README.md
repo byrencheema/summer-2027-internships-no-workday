@@ -2,13 +2,13 @@
 
 # Summer 2027 Software Engineering Internships (No Workday)
 
-**265 open Summer 2027 internships** in software engineering, AI, machine learning and data science in the US. None of them use Workday, so there is no account to make for each company.
+**264 open Summer 2027 internships** in software engineering, AI, machine learning and data science in the US. None of them use Workday, so there is no account to make for each company.
 
 **[headcount](https://itsheadcount.com/?ref=github) can fill out these applications for you.** [Create a free account](https://itsheadcount.com/signup?ref=github) and send 5 a day for free.
 
 ## Browse by role
 
-- [Software engineering internships](#software-engineering-internships) (177)
+- [Software engineering internships](#software-engineering-internships) (176)
 - [AI and machine learning internships](#ai-and-machine-learning-internships) (54)
 - [Data science internships](#data-science-internships) (34)
 
@@ -88,7 +88,6 @@
 | **Muon Space** | Software Engineering Intern-Information Systems (Summer 2027) | San Jose, CA | Nov&nbsp;12 | [Apply](https://job-boards.greenhouse.io/muonspace/jobs/5293973007) |
 | **Vital Lyfe** | Software Engineering Internship - Summer 2027 | Los Angeles - Greater Area, California | Nov&nbsp;12 | [Apply](https://jobs.ashbyhq.com/vital-lyfe/5b5e7e6d-d59e-410b-9a7f-619717c3c942) |
 | **Shield** | Summer 2027 - Software Engineer Intern | San Diego, CA, US +3 | Nov&nbsp;12 | [Apply](https://jobs.ashbyhq.com/shield/db04c516-d21a-449c-8bfd-1cf830eafb5a) |
-| **EP Wealth Advisors** | Data AI Engineering Intern | Torrance CA +1 | Nov&nbsp;11 | [Apply](https://jobs.lever.co/epwealth/b9b8ce36-70e5-495e-8ec2-f06456b5851b) |
 | **Astranis** | Embedded Software Developer, Network/Payload Intern (Summer 2027) | San Francisco | Nov&nbsp;11 | [Apply](https://job-boards.greenhouse.io/astranis/jobs/4704569006) |
 | **Skydio** | Middleware Software Engineer Intern - Summer 2027 | San Mateo, California, United States | Nov&nbsp;10 | [Apply](https://jobs.ashbyhq.com/skydio/c85af510-9fe4-4167-a914-c3ab344bef03) |
 | **Addepar** | AI Engineering Intern - Summer 2027 | New York, NY | Nov&nbsp;10 | [Apply](https://job-boards.greenhouse.io/addepar1/jobs/8927543002) |
