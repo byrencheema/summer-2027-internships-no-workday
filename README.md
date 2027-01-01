@@ -2,13 +2,13 @@
 
 # Summer 2027 Software Engineering Internships (No Workday)
 
-**264 open Summer 2027 internships** in software engineering, AI, machine learning and data science in the US. None of them use Workday, so there is no account to make for each company.
+**263 open Summer 2027 internships** in software engineering, AI, machine learning and data science in the US. None of them use Workday, so there is no account to make for each company.
 
 **[headcount](https://itsheadcount.com/?ref=github) can fill out these applications for you.** [Create a free account](https://itsheadcount.com/signup?ref=github) and send 5 a day for free.
 
 ## Browse by role
 
-- [Software engineering internships](#software-engineering-internships) (176)
+- [Software engineering internships](#software-engineering-internships) (175)
 - [AI and machine learning internships](#ai-and-machine-learning-internships) (54)
 - [Data science internships](#data-science-internships) (34)
 
@@ -54,7 +54,6 @@
 | **Rivian and Volkswagen Group Technologies** | Software Engineering Intern - Applications, Infotainment & Mobile (May/June - December 2027) | Irvine, California +1 | Dec&nbsp;2 | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/046d2458-3f89-4745-ab71-1f9936788fd4) |
 | **Moloco** | Software Engineer Intern (2027 Summer U.S.) | Menlo Park, California, United States +1 | Dec&nbsp;1 | [Apply](https://job-boards.greenhouse.io/moloco/jobs/8220100003) |
 | **Skydio** | Autonomy Engineer Intern, Autonomy Infrastructure, Systems and Tools, 2027 (HQ) | San Mateo, California, United States | Dec&nbsp;1 | [Apply](https://jobs.ashbyhq.com/skydio/ec82eb16-a5b4-46e7-827a-326b33d7d2cb) |
-| **Robinhood** | Software Engineering Intern, iOS (Summer 2027) | Menlo Park, CA | Dec&nbsp;1 | [Apply](https://job-boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735) |
 | **E-gineering** | Summer 2027 Software Development Intern | Indianapolis, IN | Dec&nbsp;1 | [Apply](https://job-boards.greenhouse.io/eginterns/jobs/8770427002) |
 | **Netic** | Software Engineer, Intern | San Francisco, California | Nov&nbsp;30 | [Apply](https://jobs.ashbyhq.com/netic/4fdf0ad2-7cc7-465d-8045-80adf42e90f1) |
 | **Stand Insurance** | Software Engineer Intern, Applied Science (Summer 2027) | San Francisco, California | Nov&nbsp;30 | [Apply](https://jobs.ashbyhq.com/StandInsurance/3b895f53-9bb3-4b0f-a6da-6745a7736f58) |
